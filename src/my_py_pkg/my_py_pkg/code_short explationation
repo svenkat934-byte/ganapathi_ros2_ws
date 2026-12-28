@@ -1,9 +1,0 @@
-code file:- "Battery_node.py"
-file code is about how battery percentage is reduceding for every 1.0sec printing battery level with simple function
------
-code files:- "RobotArmPickOperaton_client.py" is a action client example and "RobotArmPickOperation_server.py" is a action server example
-this code file is about understanding how robotarm is moving in theoryically and pciking the goal object. 
------
-code files:- "RobotBatterCharging_server.py" is a action server example showing how incrementing robot battery in 10 percentage upto goal receive from action cleint and passing message of updates 
-"RobotBatterCharging_client.py" is a action client example showing the intracting between how the battery percentage goal is sent to server and recevive updates
-----
