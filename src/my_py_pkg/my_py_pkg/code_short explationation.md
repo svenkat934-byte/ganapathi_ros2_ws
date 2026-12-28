@@ -27,4 +27,5 @@ code file:- "RobotNavigateServer.py" and "RobotNavigateDistance_client.py" is a 
 code file:- "count_until_client.py" and "Count_client_minimal.py" is a action client showing the node send count goal value as 5 with timer 0.5
 "count_until_server.py" and "count_until_server_minimal.py" is a action server showing increment counter value received from client till the goal value with given timer.
 ------------------------------------------
+code file:- "robot_parameter_example.py" is example of how parameter works in node 
 
