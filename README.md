@@ -47,6 +47,10 @@ Contains the main Python logic for implementing ROS 2 nodes and node communicati
 
 **Connected to:** ROS 2 Python node development and communication.
 
+**Code Documentation:**
+
+➡️ [Click here to read Python Code Short Explanation](https://github.com/svenkat934-byte/ganapathi_ros2_ws/blob/main/src/my_py_pkg/my_py_pkg/code_short%20explationation.md)
+
 ---
 
 ### 2.2 my_robot_bringup
